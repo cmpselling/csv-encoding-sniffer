@@ -21,9 +21,9 @@ python3 csv_encoding_sniffer.py examples/menu.json
 
 ### 関連する有料製品（BOOTH）
 
-- [O01 注文・入金照合ツール](https://cmpse.booth.pm/items/9567562) で、注文と入金をIDごとに突き合わせ、金額の差や片方にしかない行を確認できます。
+- [O01 注文・入金照合ツール](https://cmpse.booth.pm/items/9567562) で、注文と入金をIDごとに突き合わせ、金額の差や片方にしかない行を確認できます（[無料サンプル](https://cmpse.booth.pm/items/9568146)あり）。
 - [O02 n8nテンプレート3本セット](https://cmpse.booth.pm/items/9567699) は、問い合わせの振り分け、請求一覧のCSV出力、SNSの下書き作成に使えます。
-- O14（公開予定）は、所定の形式の請求書テキストをCSVに転記し、税額と合計を確認するツールです。公開状況は[ショップ](https://cmpse.booth.pm/)でご確認ください。
+- [O14 適格請求書8%・10%検算CLI](https://cmpse.booth.pm/items/9568063) は、所定の形式の請求書テキストをCSVに転記し、税額と合計を確認するツールです。その他の公開物は[ショップ](https://cmpse.booth.pm/)をご覧ください。
 
 ## English
 
@@ -44,6 +44,6 @@ python3 csv_encoding_sniffer.py examples/menu.json
 
 ### Related paid products on BOOTH
 
-- [O01 CSV/TSV reconciliation](https://cmpse.booth.pm/items/9567562) compares orders and payments by ID to find amount differences and missing records.
+- [O01 CSV/TSV reconciliation](https://cmpse.booth.pm/items/9567562) compares orders and payments by ID to find amount differences and missing records ([free sample](https://cmpse.booth.pm/items/9568146) available).
 - [O02 n8n templates](https://cmpse.booth.pm/items/9567699) cover inbox triage, invoice CSV exports and social post drafts.
-- O14 (planned) converts invoice text in a prescribed format to CSV and checks tax amounts and totals. Check the [shop](https://cmpse.booth.pm/) for availability.
+- [O14 invoice-to-CSV checker](https://cmpse.booth.pm/items/9568063) converts invoice text in a prescribed format to CSV and checks tax amounts and totals. See the [shop](https://cmpse.booth.pm/) for all tools.
